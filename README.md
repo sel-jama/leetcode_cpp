@@ -4,6 +4,8 @@
 
 A practice collection of standalone LeetCode solutions, organized by problem.
 
+![Balanced brackets. A closing bracket matches the most recent opening one.](docs/project-diagram.svg)
+
 ## Browse by topic
 
 | Topic | Example solutions |
