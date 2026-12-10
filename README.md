@@ -1,20 +1,21 @@
 # LeetCode in C++
 
-> C++ · Algorithms · Problem solving
+A source index for the collection. Each link opens the solution file directly.
 
-A practice collection of standalone LeetCode solutions, organized by problem.
+### Arrays and search
 
-![Balanced brackets. A closing bracket matches the most recent opening one.](docs/project-diagram.svg)
+[Two Sum](TwoSum/solution.cpp) · [Merge Sorted Array](MergeSortedArray/solution.cpp) · [Remove Duplicates from Sorted Array](RemoveDuplicatesfromSortedArray/solution.cpp) · [Remove Element](RemoveElement/solution.cpp) · [Search Insert Position](SearchInsertPosition/solution.cpp) · [Plus One](PlusOne/solution.cpp)
 
-## Browse by topic
+### Strings
 
-| Topic | Example solutions |
-| --- | --- |
-| Arrays and search | [Two Sum](TwoSum/), [Merge Sorted Array](MergeSortedArray/), [Search Insert Position](SearchInsertPosition/) |
-| Strings | [Longest Common Prefix](LongestCommonPrefix/), [Valid Palindrome](ValidPalindrome/), [Reverse String](ReverseString/) |
-| Stacks | [Valid Parentheses](ValidParentheses/) |
-| Numbers and bit operations | [Add Binary](AddBinary/), [Number of 1 Bits](Numberof1Bits/), [Single Number](SingleNumber/) |
+[Find Index Of First Occurrence In String](FindIndexOfFirstOccurrenceInString/solution.cpp) · [Length of Last Word](LengthofLastWord/solution.cpp) · [Longest Common Prefix](LongestCommonPrefix/solution.cpp) · [Longest Palindrome](LongestPalindrome/solution.cpp) · [Reverse String](ReverseString/solution.cpp) · [String To Integer](StringToInteger/solution.cpp) · [Valid Palindrome](ValidPalindrome/solution.cpp) · [Roman To Integer](RomanToInteger/solution.cpp)
 
-## Use a solution
+### Stacks
 
-Open a problem folder and read its C++ source. The folders are separate exercises with no shared Makefile. To run a platform-style snippet locally, add a small driver with your own test inputs.
+[Valid Parentheses](ValidParentheses/solution.cpp)
+
+### Numbers and bits
+
+[Add Binary](AddBinary/solution.cpp) · [Add Digits](AddDigits/solution.cpp) · [Happy Number](HappyNumber/solution.cpp) · [Number Palindrome](NumberPalindrome/solution.cpp) · [Numberof1Bits](Numberof1Bits/solution.cpp) · [Pow](Pow/solution.cpp) · [Single Number](SingleNumber/solution.cpp) · [Sqrt](Sqrt/solution.cpp)
+
+Each folder is a separate exercise. To run one locally, supply a small driver with test inputs for its solution method.
